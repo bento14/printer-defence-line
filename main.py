@@ -1,4 +1,4 @@
-"""The Printer's Defence — one-line entry for make.fun.
+"""The Printer's Defence — one-line entry for make.fun (v2).
 
 Writes the printer's own first-person excuse to /output/entry.txt
 (falling back to ./output/entry.txt when /output is not writable).
@@ -9,8 +9,8 @@ import os
 import sys
 
 LINE = (
-    "You named it final, final2, then FINAL_real — I jammed to give "
-    "you five minutes to decide which lie we're printing."
+    "You ignored my blinking orange light since March — five minutes "
+    "before the deadline is a bold time to start a relationship."
 )
 
 
